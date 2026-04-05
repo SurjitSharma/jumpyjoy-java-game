@@ -1,0 +1,12 @@
+
+						                        		      EB
+EB                                                                                            CA
+BF          o o o                o o o o o o o o o o o o o o o o o o o o o o o o              CA
+AD         IIIIIII      o   o   IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII            CA
+AD                      IIIIIII               II      2   o   o   IAAAAAAAAAAAAAAAI            CA
+AD       III               1          II          IIIII   IAAAAAAAAAAAAAAAII o o o o   CA
+AD                  II       III                                 IAAAAAAAAAAAAAAAII o o o o   CA
+AD     III                                                 * IAAAAAAAAAAAAAAAI  IIIIIII   CA
+AD                            IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII  o o o o o CA
+AD               EBBBBBBBBBBBBBBBF o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o CA
+AHBBBBBBBBBBBBBBGAAAAAAAAAAAAAAAHBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGA

@@ -1,0 +1,727 @@
+﻿.\gradlew.bat : WARNING: 
+A restricted method in 
+java.lang.System has been 
+called
+At line:1 char:1
++ .\gradlew.bat 
+assembleDebug --console 
+plain > build_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (W  
+  ARNING: A rest...has    
+ been called:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+WARNING: 
+java.lang.System::load 
+has been called by net.rub
+ygrapefruit.platform.inter
+nal.NativeLibraryLoader 
+in an unnamed module (file
+:/C:/Users/Rohit/.gradle/w
+rapper/dists/gradle-8.9-bi
+n/90cnw93cvbtalezasaz0blq0
+a/gradle-8.9/lib/native-pl
+atform-0.22-milestone-26.j
+ar)
+WARNING: Use --enable-nati
+ve-access=ALL-UNNAMED to 
+avoid a warning for 
+callers in this module
+WARNING: Restricted 
+methods will be blocked 
+in a future release 
+unless native access is 
+enabled
+
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 34
+
+This Android Gradle plugin (8.1.0) was tested up to compileSdk = 33 (and compileSdkPreview = "UpsideDownCakePrivacySandbox").
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 34.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 34 is available.
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=34
+to this project's gradle.properties.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac FAILED
+warning: [options] source 
+value 8 is obsolete and 
+will be removed in a 
+future release
+warning: [options] target 
+value 8 is obsolete and 
+will be removed in a 
+future release
+warning: [options] To 
+suppress warnings about 
+obsolete options, use 
+-Xlint:-options.
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\MapLoader.java:8
+: error: package 
+com.aman.jumpyjoy.sprites 
+does not exist
+import com.aman.jumpyjoy.s
+prites.*;
+                        ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\TileMapDrawer.ja
+va:7: error: package 
+com.aman.jumpyjoy.sprites 
+does not exist
+import com.aman.jumpyjoy.s
+prites.Creature;
+                          
+      ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+21: error: package 
+com.aman.jumpyjoy.sprites 
+does not exist
+import com.aman.jumpyjoy.s
+prites.Creature;
+                          
+      ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+22: error: package 
+com.aman.jumpyjoy.sprites 
+does not exist
+import com.aman.jumpyjoy.s
+prites.Player;
+                          
+      ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+23: error: package 
+com.aman.jumpyjoy.sprites 
+does not exist
+import com.aman.jumpyjoy.s
+prites.PowerUp;
+                          
+      ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+185: error: cannot find 
+symbol
+    private void 
+updateCreature(Creature 
+creature, long 
+elapsedTime) {
+                          
+      ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+259: error: cannot find 
+symbol
+    private void checkPlay
+erCollision(Player 
+player, boolean canKill) {
+                          
+            ^
+  symbol:   class Player
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+283: error: cannot find 
+symbol
+    private void 
+acquirePowerUp(PowerUp 
+powerUp) {
+                          
+      ^
+  symbol:   class PowerUp
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\MapLoader.java:1
+57: error: cannot find 
+symbol
+        playerSprite = 
+new Player(pa[0], pa[1], 
+pa[2], pa[3]);
+                          
+ ^
+  symbol:   class Player
+  location: class 
+MapLoader
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\MapLoader.java:1
+58: error: cannot find 
+symbol
+        flySprite = new 
+Fly(fa[0], fa[1], fa[2], 
+fa[3]);
+                        ^
+  symbol:   class Fly
+  location: class 
+MapLoader
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\MapLoader.java:1
+59: error: cannot find 
+symbol
+        grubSprite = new 
+Grub(ga[0], ga[1], ga[2], 
+ga[3]);
+                         ^
+  symbol:   class Grub
+  location: class 
+MapLoader
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\MapLoader.java:1
+86: error: package 
+PowerUp does not exist
+        goalSprite = new 
+PowerUp.Goal(anim);
+                          
+      ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\MapLoader.java:1
+95: error: package 
+PowerUp does not exist
+        coinSprite = new 
+PowerUp.Star(anim);
+                          
+      ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\MapLoader.java:2
+08: error: package 
+PowerUp does not exist
+        musicSprite = new 
+PowerUp.Music(anim);
+                          
+       ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\TileMapDrawer.ja
+va:62: error: cannot find 
+symbol
+            if (sprite 
+instanceof Creature && sx 
+>= 0 && sx < screenWidth) 
+((Creature) 
+sprite).wakeUp();
+                          
+        ^
+  symbol:   class Creature
+  location: class 
+TileMapDrawer
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\game\TileMapDrawer.ja
+va:62: error: cannot find 
+symbol
+            if (sprite 
+instanceof Creature && sx 
+>= 0 && sx < screenWidth) 
+((Creature) 
+sprite).wakeUp();
+                          
+                          
+                         ^
+  symbol:   class Creature
+  location: class 
+TileMapDrawer
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+148: error: cannot find 
+symbol
+        Creature player = 
+(Creature) 
+map.getPlayer();
+        ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+148: error: cannot find 
+symbol
+        Creature player = 
+(Creature) 
+map.getPlayer();
+                          
+ ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+151: error: cannot find 
+symbol
+        if 
+(player.getState() == 
+Creature.STATE_DEAD) {
+                          
+       ^
+  symbol:   variable 
+Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+161: error: cannot find 
+symbol
+                ((Player) 
+player).jump(false);
+                  ^
+  symbol:   class Player
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+173: error: cannot find 
+symbol
+            if (sprite 
+instanceof Creature) {
+                          
+        ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+174: error: cannot find 
+symbol
+                Creature 
+creature = (Creature) 
+sprite;
+                ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+174: error: cannot find 
+symbol
+                Creature 
+creature = (Creature) 
+sprite;
+                          
+           ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+175: error: cannot find 
+symbol
+                if 
+(creature.getState() == 
+Creature.STATE_DEAD) {
+                          
+                 ^
+  symbol:   variable 
+Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+200: error: cannot find 
+symbol
+        if (creature 
+instanceof Player) checkPl
+ayerCollision((Player) 
+creature, false);
+                          
+      ^
+  symbol:   class Player
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+200: error: cannot find 
+symbol
+        if (creature 
+instanceof Player) checkPl
+ayerCollision((Player) 
+creature, false);
+                          
+                          
+          ^
+  symbol:   class Player
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+213: error: cannot find 
+symbol
+        if (creature 
+instanceof Player) {
+                          
+      ^
+  symbol:   class Player
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+215: error: cannot find 
+symbol
+            checkPlayerCol
+lision((Player) creature, 
+canKill);
+                          
+        ^
+  symbol:   class Player
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+242: error: cannot find 
+symbol
+        if (s1 instanceof 
+Creature && !((Creature) 
+s1).isAlive()) return 
+false;
+                          
+^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+242: error: cannot find 
+symbol
+        if (s1 instanceof 
+Creature && !((Creature) 
+s1).isAlive()) return 
+false;
+                          
+               ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+243: error: cannot find 
+symbol
+        if (s2 instanceof 
+Creature && !((Creature) 
+s2).isAlive()) return 
+false;
+                          
+^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+243: error: cannot find 
+symbol
+        if (s2 instanceof 
+Creature && !((Creature) 
+s2).isAlive()) return 
+false;
+                          
+               ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+262: error: cannot find 
+symbol
+        if 
+(collisionSprite 
+instanceof PowerUp) {
+                          
+             ^
+  symbol:   class PowerUp
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+263: error: cannot find 
+symbol
+            
+acquirePowerUp((PowerUp) 
+collisionSprite);
+                          
+  ^
+  symbol:   class PowerUp
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+264: error: cannot find 
+symbol
+        } else if 
+(collisionSprite 
+instanceof Creature) {
+                          
+                    ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+265: error: cannot find 
+symbol
+            Creature 
+badguy = (Creature) 
+collisionSprite;
+            ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+265: error: cannot find 
+symbol
+            Creature 
+badguy = (Creature) 
+collisionSprite;
+                          
+     ^
+  symbol:   class Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+267: error: cannot find 
+symbol
+                badguy.set
+State(Creature.STATE_DYING
+);
+                          
+      ^
+  symbol:   variable 
+Creature
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.9/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+14 actionable tasks: 1 executed, 13 up-to-date
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+271: error: cannot find 
+symbol
+                player.set
+State(Creature.STATE_DYING
+);
+                          
+      ^
+  symbol:   variable 
+Creature
+  location: class 
+GameSurfaceView
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+285: error: package 
+PowerUp does not exist
+        if (powerUp 
+instanceof PowerUp.Star) {
+                          
+            ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+288: error: package 
+PowerUp does not exist
+        } else if 
+(powerUp instanceof 
+PowerUp.Goal) {
+                          
+                   ^
+C:\Users\Rohit\OneDrive\De
+sktop\JumpyJoy-Java-2D-Gam
+e-master\android-app\app\s
+rc\main\java\com\aman\jump
+yjoy\GameSurfaceView.java:
+302: error: draw(Canvas) 
+in GameSurfaceView cannot 
+override draw(Canvas) in 
+SurfaceView
+    private void 
+draw(Canvas canvas) {
+                 ^
+  attempting to assign 
+weaker access privileges; 
+was public
+Note: C:\Users\Rohit\OneDr
+ive\Desktop\JumpyJoy-Java-
+2D-Game-master\android-app
+\app\src\main\java\com\ama
+n\jumpyjoy\MainActivity.ja
+va uses or overrides a 
+deprecated API.
+Note: Recompile with 
+-Xlint:deprecation for 
+details.
+42 errors
+3 warnings
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugJavaWith
+Javac'.
+> Compilation failed; see 
+the compiler error output 
+for details.
+
+* Try:
+> Run with --info option 
+to get more log output.
+> Run with --scan to get 
+full insights.
+
+BUILD FAILED in 1s
